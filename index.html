@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Love Percentage Calculator</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Form Section -->
+        <div id="form-section">
+            <h1><i class="fas fa-heart heart-icon"></i>Love Calculator</h1>
+            
+            <div class="input-group">
+                <input type="text" id="name1" class="input-field" placeholder="First Name">
+                <button class="delete-btn" onclick="clearInput('name1')">
+                    <i class="fas fa-times"></i>
+                </button>
+                <div class="error-message" id="name1-error">Please enter a name</div>
+            </div>
+            
+            <div class="gender-selection">
+                <label class="gender-option">
+                    <input type="radio" name="gender1" value="male">
+                    <span class="gender-circle"></span>
+                    <span class="gender-label">Male</span>
+                </label>
+                <label class="gender-option">
+                    <input type="radio" name="gender1" value="female">
+                    <span class="gender-circle"></span>
+                    <span class="gender-label">Female</span>
+                </label>
+            </div>
+            <div class="error-message" id="gender1-error">Please select a gender</div>
+            
+            <select id="zodiac1" class="zodiac-select">
+                <option value="">Select Zodiac Sign</option>
+                <option value="Aries">Aries</option>
+                <option value="Taurus">Taurus</option>
+                <option value="Gemini">Gemini</option>
+                <option value="Cancer">Cancer</option>
+                <option value="Leo">Leo</option>
+                <option value="Virgo">Virgo</option>
+                <option value="Libra">Libra</option>
+                <option value="Scorpio">Scorpio</option>
+                <option value="Sagittarius">Sagittarius</option>
+                <option value="Capricorn">Capricorn</option>
+                <option value="Aquarius">Aquarius</option>
+                <option value="Pisces">Pisces</option>
+            </select>
+            <div class="error-message" id="zodiac1-error">Please select a zodiac sign</div>
+            
+            <div class="input-group">
+                <input type="text" id="name2" class="input-field" placeholder="Second Name">
+                <button class="delete-btn" onclick="clearInput('name2')">
+                    <i class="fas fa-times"></i>
+                </button>
+                <div class="error-message" id="name2-error">Please enter a name</div>
+            </div>
+            
+            <div class="gender-selection">
+                <label class="gender-option">
+                    <input type="radio" name="gender2" value="male">
+                    <span class="gender-circle"></span>
+                    <span class="gender-label">Male</span>
+                </label>
+                <label class="gender-option">
+                    <input type="radio" name="gender2" value="female">
+                    <span class="gender-circle"></span>
+                    <span class="gender-label">Female</span>
+                </label>
+            </div>
+            <div class="error-message" id="gender2-error">Please select a gender</div>
+            
+            <select id="zodiac2" class="zodiac-select">
+                <option value="">Select Zodiac Sign</option>
+                <option value="Aries">Aries</option>
+                <option value="Taurus">Taurus</option>
+                <option value="Gemini">Gemini</option>
+                <option value="Cancer">Cancer</option>
+                <option value="Leo">Leo</option>
+                <option value="Virgo">Virgo</option>
+                <option value="Libra">Libra</option>
+                <option value="Scorpio">Scorpio</option>
+                <option value="Sagittarius">Sagittarius</option>
+                <option value="Capricorn">Capricorn</option>
+                <option value="Aquarius">Aquarius</option>
+                <option value="Pisces">Pisces</option>
+            </select>
+            <div class="error-message" id="zodiac2-error">Please select a zodiac sign</div>
+            
+            <button class="calculate-btn" onclick="calculateLove()">
+                Calculate Love
+            </button>
+            
+            <div id="loading" class="loading-container">
+                <div class="heart-loader animate"></div>
+                <div class="loading-text">Calculating cosmic compatibility...</div>
+            </div>
+        </div>
+        
+        <!-- Result Section -->
+        <div id="result-section" class="result-section">
+            <h1><i class="fas fa-heart heart-icon"></i>Love Compatibility Result</h1>
+            
+            <img src="https://astrodunia.com/wp-content/uploads/2025/07/ChatGPT-Image-Jul-24-2025-01_27_17-PM.png" alt="Love Compatibility" class="result-image">
+            
+            <div class="percentage" id="percentage">90%</div>
+            <div class="message" id="message">Your hearts beat as one, creating a rhythm of pure love! 💕</div>
+            
+            <button class="back-btn" onclick="showForm()">
+                <i class="fas fa-arrow-left"></i> Calculate Again
+            </button>
+        </div>
+    </div>
+    
+    <div class="footer">
+        Made with <span class="heart">❤️</span> by Sauravhhh
+    </div>
+
+    <script src="script.js"></script>
+</body>
+                  </html>
